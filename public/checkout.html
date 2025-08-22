@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Checkout</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="flex">
+        <a href="/">← Back</a>
+        <strong>Checkout</strong>
+        <span class="badge" id="cartCount">0</span>
+      </div>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/admin.html">Admin</a>
+        <a href="/checkout.html">Checkout</a>
+      </nav>
+    </header>
+    <div class="container">
+      <h2>Your Cart</h2>
+      <div id="cartItems"></div>
+      <h3>Customer Details</h3>
+      <form id="checkoutForm">
+        <input name="name" placeholder="Full Name" required />
+        <input name="email" placeholder="Email" type="email" required />
+        <input name="phone" placeholder="Phone" required />
+        <input name="address" placeholder="Address" required />
+        <input name="city" placeholder="City" required />
+        <input name="country" placeholder="Country" required />
+        <input name="postalCode" placeholder="Postal Code" required />
+        <select name="paymentMethod">
+          <option value="COD">Cash on Delivery (COD)</option>
+          <option value="Manual-bKash">Manual bKash (enter later)</option>
+        </select>
+        <button class="btn primary" type="submit">Place Order</button>
+      </form>
+      <div id="result"></div>
+    </div>
+    <script src="/checkout.js"></script>
+  </body>
+</html>

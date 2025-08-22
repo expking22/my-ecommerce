@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Admin</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="flex">
+        <a href="/">← Back</a>
+        <strong>Admin Panel</strong>
+      </div>
+    </header>
+    <div class="container">
+      <section id="loginSection">
+        <h3>Login</h3>
+        <form id="loginForm">
+          <input type="password" name="password" placeholder="Admin Password" required />
+          <button class="btn primary" type="submit">Login</button>
+        </form>
+        <div id="loginMsg"></div>
+      </section>
+
+      <section id="adminSection" style="display:none;">
+        <h3>Products</h3>
+        <form id="createForm">
+          <input name="title" placeholder="Title" required />
+          <textarea name="description" placeholder="Description"></textarea>
+          <input name="price" type="number" step="0.01" placeholder="Price" required />
+          <input name="stock" type="number" placeholder="Stock" required />
+          <input name="image" placeholder="Image URL (/images/... or full URL)" />
+          <input name="category" placeholder="Category" />
+          <button class="btn primary" type="submit">Add Product</button>
+        </form>
+        <div id="adminMsg"></div>
+        <div id="productList" class="grid"></div>
+
+        <h3>Orders</h3>
+        <div id="orders"></div>
+      </section>
+    </div>
+    <script src="/admin.js"></script>
+  </body>
+</html>
